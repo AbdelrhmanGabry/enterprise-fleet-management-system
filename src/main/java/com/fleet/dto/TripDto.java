@@ -1,0 +1,40 @@
+package com.fleet.dto;
+import com.fleet.enums.*;
+import lombok.*;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+@Data @Builder @NoArgsConstructor @AllArgsConstructor
+public class TripDto {
+    private Long id;
+    private String tripNumber;
+    private Long vehicleId;
+    private String vehiclePlate;
+    private String vehicleMakeModel;
+    private Long driverId;
+    private String driverName;
+    private Long dispatcherId;
+    private String dispatcherName;
+    private TripType tripType;
+    private TripStatus status;
+    private TripPriority priority;
+    private String originAddress;
+    private BigDecimal originLat;
+    private BigDecimal originLng;
+    private String destinationAddress;
+    private BigDecimal destinationLat;
+    private BigDecimal destinationLng;
+    private LocalDateTime scheduledStart;
+    private LocalDateTime actualStart;
+    private LocalDateTime estimatedArrival;
+    private LocalDateTime actualArrival;
+    private LocalDateTime completedAt;
+    private BigDecimal distanceKm;
+    private Integer durationMinutes;
+    private BigDecimal fuelUsed;
+    private String passengerName;
+    private String passengerPhone;
+    private Integer passengerCount;
+    private String cargoDescription;
+    private String notes;
+    private LocalDateTime createdAt;
+}
